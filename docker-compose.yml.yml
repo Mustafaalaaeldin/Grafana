@@ -1,0 +1,20 @@
+grafana:
+    image: grafana/grafana:latest
+    container_name: grafana
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    volumes:
+      - grafana_data:/var/lib/grafana
+    networks:
+      - infra-net
+
+volumes:
+  postgres_data:
+  netbox_data:
+  zabbix_db:
+  grafana_data:
+
+networks:
+  infra-net:
+    driver: bridge
