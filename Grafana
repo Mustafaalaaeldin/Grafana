@@ -1,0 +1,82 @@
+# Grafana Monitoring Deployment
+
+DevOps monitoring project using Grafana and Docker Compose.
+
+## Technologies
+
+* Docker
+* Docker Compose
+* Grafana
+* Linux
+* Git & GitHub
+
+## Features
+
+* Infrastructure monitoring
+* Server monitoring
+* Dashboard visualization
+* Metrics collection integration
+* Real-time performance monitoring
+* Custom dashboards
+
+## Deployment
+
+```bash
+docker compose up -d
+```
+
+## Access Grafana
+
+```text
+http://localhost:3000
+```
+
+Default credentials:
+
+```text
+Username: admin
+Password: admin
+```
+
+## Project Structure
+
+```text
+Grafana/
+├── docker-compose.yml    # Docker services configuration
+├── README.md             # Project documentation
+├── dashboards/           # Dashboard configurations
+├── provisioning/         # Grafana provisioning files
+└── LICENSE               # Project license
+```
+
+## Architecture
+
+```text
+Users
+  |
+  |
+Web Browser
+  |
+  |
+Grafana Dashboard
+  |
+  |
+Data Sources
+  |
+  +---- Prometheus
+  |
+  +---- Node Exporter
+  |
+  +---- Other Monitoring Sources
+```
+
+## Use Cases
+
+* Infrastructure Monitoring
+* Server Performance Monitoring
+* Network Monitoring
+* DevOps Observability
+* Homelab Monitoring
+
+## Author
+
